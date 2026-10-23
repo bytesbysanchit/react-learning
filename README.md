@@ -1,7 +1,6 @@
 # ⚛️ React Learning
 
 Welcome to my React.js learning repository!
-
 This repository contains my practice code, exercises, and projects as I learn React.js.
 
 ## 🛠️ Technologies
