@@ -38,7 +38,6 @@ This repository contains my practice code, exercises, and projects as I learn Re
 ## 🎯 Goal
 
 The goal of this repository is to:
-
 - Learn React.js from basics to advanced concepts.
 - Practice React through exercises and projects.
 - Build a strong understanding of modern React.
