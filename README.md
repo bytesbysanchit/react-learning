@@ -51,4 +51,5 @@ This repository follows the React course by SuperSimpleDev.
 ## 📝 Note
 
 This is a personal learning repository. The code is written while learning concepts and completing exercises from the course.
+
 New topics, exercises, and projects will be added as I progress.
