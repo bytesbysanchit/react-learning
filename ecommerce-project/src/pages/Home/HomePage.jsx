@@ -1,4 +1,4 @@
-import { Header } from '../components/Header';
+import { Header } from '../../components/Header';
 import CheckmarkIcon from '../assets/images/icons/checkmark.png';
 import './HomePage.css';
 
